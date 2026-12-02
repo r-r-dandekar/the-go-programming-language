@@ -1,8 +1,8 @@
 31 Oct  -> Chapter 2
 5 Nov   -> Chapter 3
 23 Nov  -> Chapter 4
-30 Nov  -> Chapter 5
-7 Dev  -> Chapter 6
+3 Dec  -> Chapter 5
+6 Dev  -> Chapter 6
 16 Dec   -> Chapter 7
 28 Dec  -> Chapter 8
 4 Jan  -> Chapter 9
