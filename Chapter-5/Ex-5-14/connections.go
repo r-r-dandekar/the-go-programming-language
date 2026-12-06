@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-var towns = map[string]map[string]bool{
+var nodes = map[string]map[string]bool{
 	"A": {
 		"B": true,
 		"D": true,
@@ -51,7 +51,7 @@ func connectionDegrees(start string, maxDegree int) map[string]int {
 		if currentDegree > maxDegree {
 			return neighbours
 		}
-		for k := range towns[item] {
+		for k := range nodes[item] {
 			if degrees[k] == 0 {
 				degrees[k] = currentDegree
 				neighbours = append(neighbours, k)
