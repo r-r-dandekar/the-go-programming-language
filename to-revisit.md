@@ -15,3 +15,8 @@
  - Did this rather lazily
  - Requirements in the question are vague, but they mention 'milestones' which aren't there in my solution
  - Add a filtering option to the search
+
+## Chapter 7
+
+### Ex-7-8
+ - "Compare that approach with repeated sorting using sort.Stable."

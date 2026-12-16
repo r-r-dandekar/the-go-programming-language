@@ -22,3 +22,14 @@ if true {
 // Outer cfg still holds "default-config".
 fmt.Println("outside block:", cfg) // default-config
 ```
+
+
+
+## Linux Commands
+
+### grep
+```
+grep -rn "search term" .
+grep -rn "search term" ..
+grep -rn --include="*.go" "search term" ../..
+```

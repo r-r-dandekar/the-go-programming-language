@@ -1,5 +1,5 @@
 // TODO:
-// 	Setting priority of fields
+// 	Compare this approach with repeated sorting using sort.Stable.
 
 package main
 

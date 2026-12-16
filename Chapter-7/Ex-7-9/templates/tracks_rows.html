@@ -1,0 +1,13 @@
+{{range .}}
+<tr>
+  <td>{{.Title}}</td>
+  <td>{{.Artist}}</td>
+  <td>{{.Album}}</td>
+  <td>{{.Year}}</td>
+  <td>{{formatDuration .Length}}</td>
+</tr>
+{{else}}
+<tr>
+  <td colspan="5" class="text-center text-muted py-4">No tracks found.</td>
+</tr>
+{{end}}
