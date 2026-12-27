@@ -24,6 +24,9 @@ fmt.Println("outside block:", cfg) // default-config
 ```
 
 
+## Topics to Re-Read
+ - Type Assersions (7.10)
+
 
 ## Linux Commands
 
