@@ -4,7 +4,7 @@
 3 Dec  -> Chapter 5
 6 Dev  -> Chapter 6
 16 Dec   -> Chapter 7
-4 Jan  -> Chapter 8
+3 Jan  -> Chapter 8
 7 Jan  -> Chapter 9
 11 Jan   -> Chapter 10
 16 Jan   -> Chapter 11
