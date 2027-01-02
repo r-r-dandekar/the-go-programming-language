@@ -20,3 +20,9 @@
 
 ### Ex-7-8
  - "Compare that approach with repeated sorting using sort.Stable."
+
+
+## Chapter 8
+
+### Ex-8-4
+ - Not sure if I interpreted the question right, because if I did the change is trivial

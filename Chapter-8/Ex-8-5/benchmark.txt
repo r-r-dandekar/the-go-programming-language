@@ -1,0 +1,65 @@
+goos: linux
+goarch: amd64
+pkg: mandelbrotConcurrent
+cpu: 13th Gen Intel(R) Core(TM) i5-13450HX
+BenchmarkMandelbrot/mandel_res256_gr1-16         	      33	  34020783 ns/op	 9421478 B/op	  368157 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr2-16         	      48	  24718646 ns/op	 9421598 B/op	  368160 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr3-16         	      56	  21626942 ns/op	 9422302 B/op	  368163 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr5-16         	      62	  20244833 ns/op	 9423943 B/op	  368169 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr7-16         	      57	  20572965 ns/op	 9425155 B/op	  368175 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr10-16        	      58	  20543978 ns/op	 9427239 B/op	  368184 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr15-16        	      58	  20637647 ns/op	 9430664 B/op	  368198 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr20-16        	      60	  20258480 ns/op	 9434179 B/op	  368214 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr25-16        	      55	  20072372 ns/op	 9438070 B/op	  368229 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr35-16        	      61	  20421677 ns/op	 9444718 B/op	  368258 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr50-16        	      61	  19976329 ns/op	 9455135 B/op	  368303 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr75-16        	      61	  20327614 ns/op	 9474875 B/op	  368379 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr100-16       	      56	  20510732 ns/op	 9490886 B/op	  368454 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr150-16       	      61	  20762815 ns/op	 9524707 B/op	  368603 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr200-16       	      61	  20574369 ns/op	 9565889 B/op	  368754 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr250-16       	      54	  20554979 ns/op	 9597137 B/op	  368904 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr350-16       	      52	  20781465 ns/op	 9666998 B/op	  369203 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr500-16       	      61	  20918851 ns/op	 9784387 B/op	  369654 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr750-16       	      61	  20713815 ns/op	 9943864 B/op	  370403 allocs/op
+BenchmarkMandelbrot/mandel_res256_gr1000-16      	      55	  21053582 ns/op	10154016 B/op	  371154 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr1-16        	       2	 523388618 ns/op	133763136 B/op	 5891144 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr2-16        	       3	 380472354 ns/op	133763850 B/op	 5891147 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr3-16        	       3	 335735766 ns/op	133763578 B/op	 5891147 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr5-16        	       4	 312184298 ns/op	133765868 B/op	 5891156 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr7-16        	       4	 311239684 ns/op	133766676 B/op	 5891160 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr10-16       	       4	 307759906 ns/op	133768848 B/op	 5891170 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr15-16       	       4	 308256748 ns/op	133771696 B/op	 5891183 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr20-16       	       4	 307601732 ns/op	133775932 B/op	 5891200 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr25-16       	       4	 306784158 ns/op	133778568 B/op	 5891214 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr35-16       	       4	 306660872 ns/op	133785772 B/op	 5891245 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr50-16       	       4	 305820344 ns/op	133795968 B/op	 5891290 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr75-16       	       4	 304648076 ns/op	133812884 B/op	 5891365 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr100-16      	       4	 306810962 ns/op	133829568 B/op	 5891440 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr150-16      	       4	 304956224 ns/op	133862928 B/op	 5891590 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr200-16      	       4	 303213139 ns/op	133896524 B/op	 5891740 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr250-16      	       4	 304193298 ns/op	133930496 B/op	 5891890 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr350-16      	       4	 304721615 ns/op	133998630 B/op	 5892191 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr500-16      	       4	 304705720 ns/op	134098248 B/op	 5892640 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr750-16      	       4	 306167289 ns/op	134265652 B/op	 5893389 allocs/op
+BenchmarkMandelbrot/mandel_res1024_gr1000-16     	       4	 304357532 ns/op	134434124 B/op	 5894140 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr1-16        	       1	2089468705 ns/op	531634592 B/op	23564998 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr2-16        	       1	1524446539 ns/op	531635280 B/op	23565001 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr3-16        	       1	1347192332 ns/op	531635344 B/op	23565002 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr5-16        	       1	1237633925 ns/op	531636352 B/op	23565008 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr7-16        	       1	1203897837 ns/op	531638208 B/op	23565012 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr10-16       	       1	1218664519 ns/op	531640112 B/op	23565020 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr15-16       	       1	1262920690 ns/op	531642784 B/op	23565035 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr20-16       	       1	1276624837 ns/op	531645280 B/op	23565049 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr25-16       	       1	1222581483 ns/op	531650576 B/op	23565068 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr35-16       	       1	1220922871 ns/op	531657280 B/op	23565098 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr50-16       	       1	1217286468 ns/op	531666400 B/op	23565141 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr75-16       	       1	1215989499 ns/op	531683696 B/op	23565217 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr100-16      	       1	1234852104 ns/op	531700496 B/op	23565292 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr150-16      	       1	1213317613 ns/op	531734560 B/op	23565443 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr200-16      	       1	1239060686 ns/op	531767680 B/op	23565592 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr250-16      	       1	1213299594 ns/op	531800320 B/op	23565740 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr350-16      	       1	1200862144 ns/op	531868864 B/op	23566042 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr500-16      	       1	1213564846 ns/op	531969760 B/op	23566493 allocs/op
+BenchmarkMandelbrot/mandel_res2048_gr750-16      	       1	1240946439 ns/op	532137408 B/op	23567243 allocs/op
+signal: killed
+FAIL	mandelbrotConcurrent	77.220s

@@ -1,0 +1,19 @@
+goos: linux
+goarch: amd64
+pkg: mandelbrotConcurrent
+cpu: 13th Gen Intel(R) Core(TM) i5-13450HX
+BenchmarkMandelbrot/mandel_res4096_gr1-16         	       1	8471280244 ns/op	2123101176 B/op	94260776 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr2-16         	       1	6019669323 ns/op	2123083600 B/op	94260769 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr3-16         	       1	5258867716 ns/op	2123084656 B/op	94260775 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr5-16         	       1	4796758087 ns/op	2123090808 B/op	94260783 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr7-16         	       1	4797777321 ns/op	2123086464 B/op	94260779 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr10-16        	       1	4753682876 ns/op	2123103896 B/op	94260804 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr15-16        	       1	4851580807 ns/op	2123103456 B/op	94260814 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr20-16        	       1	4826995428 ns/op	2123095136 B/op	94260817 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr25-16        	       1	4857106259 ns/op	2123098704 B/op	94260834 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr35-16        	       1	4809592863 ns/op	2123107632 B/op	94260864 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr50-16        	       1	4803304622 ns/op	2123115264 B/op	94260907 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr75-16        	       1	4883578093 ns/op	2123131856 B/op	94260983 allocs/op
+BenchmarkMandelbrot/mandel_res4096_gr100-16       	       1	4836263127 ns/op	2123153968 B/op	94261060 allocs/op
+signal: killed
+FAIL	mandelbrotConcurrent	69.408s
